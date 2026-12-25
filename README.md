@@ -313,3 +313,4 @@ L'attribution est `somme des codes des lettres du pseudo, modulo 4`. Sur un gran
 - Demandez explicitement aux participants de **ne pas modifier** `check_missions.py`, `cartes.json`, `update_leaderboard.py` ni `.github/workflows/`.
 - Le check `Vérifier les missions` exécute le code de la PR : une PR qui modifie `check_missions.py` peut donc le rendre vert. Relisez les fichiers modifiés avant de fusionner. Le workflow de classement refuse de toute façon les points à une PR qui modifie autre chose que `missions.json`.
 - Le workflow de validation tourne avec `contents: read` uniquement : il ne peut rien écrire dans le dépôt.
+# -git-mission-practice
